@@ -1,0 +1,11 @@
+DEFINED_PHASES=install postinst postrm setup unpack
+DESCRIPTION=A hackable text editor for the 21st Century
+EAPI=7
+HOMEPAGE=https://atom.io/
+KEYWORDS=~amd64
+LICENSE=MIT
+RDEPEND=!app-editors/atom || ( dev-lang/python:3.12 dev-lang/python:3.14 ) dev-vcs/git x11-libs/gtk+:3 virtual/libudev dev-libs/libgcrypt x11-libs/libnotify x11-libs/libXtst dev-libs/nss gnome-base/gvfs x11-misc/xdg-utils sys-libs/libcap x11-libs/libX11 x11-libs/libXScrnSaver media-libs/alsa-lib x11-libs/libxkbfile net-misc/curl
+SLOT=0
+SRC_URI=https://github.com/atom/atom/releases/download/v1.60.0/atom-amd64.deb -> atom-amd64.deb
+_eclasses_=eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-any-r1	535228020ecaff41cf3539a63513bf58	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8	unpacker	cbd6624f820a4289653f5dcb999bea7a	xdg-utils	91bb690f22373080fa695be019b7ef94
+_md5_=5f18b09b477197ef8316037f5ee41347
